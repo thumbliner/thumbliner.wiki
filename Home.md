@@ -18,11 +18,6 @@ Written for the attentive generalists with judgment
 
 These are minimum standards for anything published here.
 
-### 3.1 Revisions (public)
-- Selectively, name the change .MD file.
-
-> Note: Git history exists.
-
 ---
 
 ## 4. Voice and Tone
