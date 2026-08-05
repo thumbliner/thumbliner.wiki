@@ -28,13 +28,13 @@ Written for the attentive.
 
 ---
 
-## 5. Structure and Information Design
+## 4. Structure and Information Design
 
-### 5.1 Minimal, readable IA
+### 4.1 Minimal, readable IA
 - Minimal UI, generous whitespace, high contrast
 - Skimmable pages
 
-### 5.2 Multiple languages
+### 4.2 Multiple languages
 - Each style represents a specific side of character
 
 ---
