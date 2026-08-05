@@ -4,23 +4,17 @@
 
 ## 1. Purpose
 
-A practice published as a public notebook. The purpose is to make legible: what I think, why I think it, what I’m doing, and who I am.
+A practice published as a public notebook.
 
 ---
 
 ## 2. Audience
 
-Written for the attentive generalists with judgment
+Written for the attentive.
 
 ---
 
-## 3. Publication Standards
-
-These are minimum standards for anything published here.
-
----
-
-## 4. Voice and Tone
+## 3. Voice and Tone
 
 ### Features
 - Calm
@@ -41,7 +35,7 @@ These are minimum standards for anything published here.
 - Skimmable pages
 
 ### 5.2 Multiple languages
-- Each style represents a specific side of personality
+- Each style represents a specific side of character
 
 ---
 
