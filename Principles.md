@@ -1,20 +1,16 @@
-# Guidelines
-
----
-
-## 1. Purpose
+## Purpose
 
 A practice published as a public notebook.
 
 ---
 
-## 2. Audience
+## Audience
 
 Written for the attentive.
 
 ---
 
-## 3. Voice and Tone
+## Voice and Tone
 
 ### Features
 - Calm
@@ -28,14 +24,14 @@ Written for the attentive.
 
 ---
 
-## 4. Structure and Information Design
+## Structure and Information Design
 
-### 4.1 Minimal, readable IA
+### Minimal, readable IA
 - Minimal UI, generous whitespace, high contrast
 - Skimmable pages
 
-### 4.2 Multiple languages
-- Each style represents a specific side of character
+### Multilingual
+- Each represents a side of character
 
 ---
 
