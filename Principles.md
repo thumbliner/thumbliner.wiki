@@ -28,7 +28,7 @@ Written for the attentive.
 - Contrast
 
 ### Multilingual
-- Each represents a side of character
+- Each represents a specific aspect
 
 ---
 
