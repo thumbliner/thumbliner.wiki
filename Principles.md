@@ -16,19 +16,16 @@ Written for the attentive.
 - Calm
 - Accessible
 
-### Emotional register
-- Engaged
-
-### Rhetorical posture
+### Rhetoric
 - Respectful
 
 ---
 
 ## Structure and Information Design
 
-### Minimal, readable IA
-- Minimal UI, generous whitespace, high contrast
-- Skimmable pages
+### Interface
+- Minimal
+- Contrast
 
 ### Multilingual
 - Each represents a side of character
